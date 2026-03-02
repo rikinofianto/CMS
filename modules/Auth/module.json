@@ -1,0 +1,12 @@
+{
+    "name": "Auth",
+    "alias": "auth",
+    "description": "Authentication module - Login, Forgot Password, Reset Password, Profile",
+    "keywords": ["auth", "login", "password", "profile"],
+    "priority": 2,
+    "providers": [
+        "Modules\\Auth\\Providers\\AuthServiceProvider",
+        "Modules\\Auth\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

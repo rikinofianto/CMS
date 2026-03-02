@@ -1,0 +1,15 @@
+{
+    "Core": true,
+    "Auth": true,
+    "Media": true,
+    "Page": true,
+    "Service": true,
+    "Portfolio": true,
+    "Blog": true,
+    "Contact": true,
+    "Seo": true,
+    "ActivityLog": true,
+    "Notification": true,
+    "Backup": true,
+    "Marketing": true
+}

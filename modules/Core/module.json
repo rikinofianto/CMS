@@ -1,0 +1,12 @@
+{
+    "name": "Core",
+    "alias": "core",
+    "description": "Core module - Users, Settings, Dashboard, Base traits, Layouts",
+    "keywords": ["core", "settings", "users"],
+    "priority": 1,
+    "providers": [
+        "Modules\\Core\\Providers\\CoreServiceProvider",
+        "Modules\\Core\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

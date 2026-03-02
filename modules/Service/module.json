@@ -1,0 +1,12 @@
+{
+    "name": "Service",
+    "alias": "service",
+    "description": "Service module - Services, Categories, Benefits, Case Studies",
+    "keywords": ["services", "categories", "case-studies"],
+    "priority": 20,
+    "providers": [
+        "Modules\\Service\\Providers\\ServiceModuleServiceProvider",
+        "Modules\\Service\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

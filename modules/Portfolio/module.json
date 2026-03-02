@@ -1,0 +1,12 @@
+{
+    "name": "Portfolio",
+    "alias": "portfolio",
+    "description": "Portfolio module - Portfolios with categories and multi-image gallery",
+    "keywords": ["portfolio", "gallery", "projects"],
+    "priority": 30,
+    "providers": [
+        "Modules\\Portfolio\\Providers\\PortfolioServiceProvider",
+        "Modules\\Portfolio\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

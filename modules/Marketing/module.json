@@ -1,0 +1,12 @@
+{
+    "name": "Marketing",
+    "alias": "marketing",
+    "description": "Marketing module - Popups, Banners, CRM/Leads, Landing Page Builder",
+    "keywords": ["marketing", "popup", "banner", "leads", "landing-page"],
+    "priority": 100,
+    "providers": [
+        "Modules\\Marketing\\Providers\\MarketingServiceProvider",
+        "Modules\\Marketing\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

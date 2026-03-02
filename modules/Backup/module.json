@@ -1,0 +1,12 @@
+{
+    "name": "Backup",
+    "alias": "backup",
+    "description": "Backup module - Backup/Restore, Maintenance Mode, Artisan Runner",
+    "keywords": ["backup", "restore", "maintenance", "artisan"],
+    "priority": 90,
+    "providers": [
+        "Modules\\Backup\\Providers\\BackupModuleServiceProvider",
+        "Modules\\Backup\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

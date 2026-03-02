@@ -1,0 +1,12 @@
+{
+    "name": "Page",
+    "alias": "page",
+    "description": "Page module - Static pages, Teams, Testimonials, Client logos, Company values, Timeline, FAQ",
+    "keywords": ["pages", "team", "testimonials", "clients", "values", "timeline", "faq"],
+    "priority": 10,
+    "providers": [
+        "Modules\\Page\\Providers\\PageServiceProvider",
+        "Modules\\Page\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Contact",
+    "alias": "contact",
+    "description": "Contact module - Form submissions management",
+    "keywords": ["contact", "form", "submissions"],
+    "priority": 50,
+    "providers": [
+        "Modules\\Contact\\Providers\\ContactServiceProvider",
+        "Modules\\Contact\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

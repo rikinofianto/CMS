@@ -1,0 +1,12 @@
+{
+    "name": "Notification",
+    "alias": "notification",
+    "description": "Notification module - Templates, email notifications, notification center",
+    "keywords": ["notification", "email", "templates"],
+    "priority": 75,
+    "providers": [
+        "Modules\\Notification\\Providers\\NotificationServiceProvider",
+        "Modules\\Notification\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,12 @@
+{
+    "name": "Seo",
+    "alias": "seo",
+    "description": "SEO module - Meta tags, Redirects, Sitemap, Robots.txt, Schema markup",
+    "keywords": ["seo", "meta", "sitemap", "redirects"],
+    "priority": 70,
+    "providers": [
+        "Modules\\Seo\\Providers\\SeoServiceProvider",
+        "Modules\\Seo\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

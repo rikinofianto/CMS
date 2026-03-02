@@ -1,0 +1,12 @@
+{
+    "name": "ActivityLog",
+    "alias": "activitylog",
+    "description": "Activity Log module - Browse and view activity logs",
+    "keywords": ["activity", "log", "audit"],
+    "priority": 80,
+    "providers": [
+        "Modules\\ActivityLog\\Providers\\ActivityLogServiceProvider",
+        "Modules\\ActivityLog\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}

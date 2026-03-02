@@ -1,0 +1,12 @@
+{
+    "name": "Blog",
+    "alias": "blog",
+    "description": "Blog module - Posts, Categories, Tags",
+    "keywords": ["blog", "posts", "articles", "news"],
+    "priority": 40,
+    "providers": [
+        "Modules\\Blog\\Providers\\BlogServiceProvider",
+        "Modules\\Blog\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
